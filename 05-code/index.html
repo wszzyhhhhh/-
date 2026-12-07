@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#F6EAD6">
+<title>瓦猫觉醒 · 云南非遗瓦猫数字插画与互动 H5</title>
+<meta name="description" content="呈贡、鹤庆、文山、永胜四派瓦猫的数字插画与请猫仪式。选流派、定釉色、写心愿，开光生成属于你的瓦猫。">
+<meta property="og:title" content="瓦猫觉醒 · 云南非遗瓦猫数字插画与互动 H5">
+<meta property="og:description" content="选流派、定釉色、写一句心愿，开光之后，带走一张只属于你的瓦猫。">
+<meta property="og:image" content="assets/img/poster.png">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23B4532F'/%3E%3Ctext x='32' y='45' font-size='34' text-anchor='middle' fill='%23F6EAD6' font-family='serif'%3E瓦%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/style.css">
+<script>
+  document.documentElement.className += ' js';
+  /* 安全网：若脚本异常，4 秒后把所有内容显示出来，避免空白页 */
+  setTimeout(function () {
+    var els = document.querySelectorAll('.reveal');
+    for (var i = 0; i < els.length; i++) els[i].classList.add('in');
+  }, 4000);
+</script>
+</head>
+<body>
+<a class="skip" href="#gallery">跳到图鉴</a>
+
+<div class="progress" aria-hidden="true"><i id="progressBar"></i></div>
+
+<header class="bar">
+  <a class="brand" href="#intro" aria-label="瓦猫觉醒，回到序章">
+    <span class="brand__cn">瓦猫觉醒</span>
+    <span class="brand__en">WA MAO · AWAKENING</span>
+  </a>
+  <button class="sound" id="soundBtn" type="button" aria-pressed="false" aria-label="开启声音">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path class="wave" d="M16.5 8.5a5 5 0 0 1 0 7"/><path class="wave" d="M19 6a8.5 8.5 0 0 1 0 12"/></svg>
+  </button>
+</header>
+
+<nav class="dots" aria-label="章节导航">
+  <a href="#intro" data-dot="intro" aria-label="序章"><i></i><span>序章</span></a>
+  <a href="#gallery" data-dot="gallery" aria-label="图鉴"><i></i><span>图鉴</span></a>
+  <a href="#ritual" data-dot="ritual" aria-label="请猫"><i></i><span>请猫</span></a>
+  <a href="#home" data-dot="home" aria-label="归宿"><i></i><span>归宿</span></a>
+</nav>
+
+<main>
+  <!-- ============ 序章 ============ -->
+  <section id="intro" class="intro">
+    <div class="hero">
+      <div class="hero__bg" id="heroBg" aria-hidden="true"></div>
+      <div class="hero__veil" aria-hidden="true"></div>
+      <div class="hero__inner wrap">
+        <p class="eyebrow eyebrow--light">云南 · 非遗 · 数字插画</p>
+        <h1 class="hero__title"><span>瓦猫</span><span>觉醒</span></h1>
+        <p class="hero__lede">屋脊上蹲了一百年的猫，<br>正在等一个新的屋顶。</p>
+        <div class="hero__cta">
+          <a class="btn btn--light" href="#ritual">请一尊瓦猫</a>
+          <a class="scrollcue" href="#gallery"><i></i>向下 · 听它开口</a>
+        </div>
+      </div>
+      <p class="hero__side" aria-hidden="true">云南 · 昆明 · 呈贡 · 鹤庆 · 文山 · 永胜</p>
+    </div>
+
+    <div class="wrap gone">
+      <p class="kicker">01 / 序章</p>
+      <h2 class="reveal">它正在从屋脊上消失</h2>
+      <div class="gone__text">
+        <p class="reveal" style="--d:.05s">瓦猫本是云南民居屋脊上的陶制小兽，张大嘴，对着天，替一家人吞掉灾祸。钢筋水泥的屋顶不再需要瓦片，也不再需要它。</p>
+        <p class="reveal" style="--d:.12s">可奇怪的是，年轻人开始把它请进窗台、书架和茶席。它从镇宅的神兽，变成了桌上的摆件——这门老手艺，正在等一种新的说法。</p>
+      </div>
+      <ul class="stats">
+        <li class="reveal" style="--d:.05s"><b><span data-count="19">0</span></b><em>项</em><span>云南瓦猫相关非遗项目</span></li>
+        <li class="reveal" style="--d:.12s"><b><span data-count="40">0</span><em class="plus">+</em></b><em>位</em><span>仍在坚持的手艺人</span></li>
+        <li class="reveal" style="--d:.19s"><b><span data-count="2">0</span></b><em>万件</em><span>2025 年瓦猫文创销量<br><small>2023 年为 1000 件</small></span></li>
+      </ul>
+      <p class="source reveal">数据来源：腾讯新闻《瓦猫正在成为旅居云南新IP》（2025）；人民网云南频道《云南瓦猫：走下屋脊 再安“新家”》。</p>
+      <p class="gone__q reveal">“老技艺缺的不是传承人，<br>是新表达。”</p>
+    </div>
+  </section>
+
+  <!-- ============ 图鉴 ============ -->
+  <section id="gallery" class="gallery">
+    <div class="wrap">
+      <p class="kicker">02 / 图鉴</p>
+      <h2 class="reveal">四张面孔，四种脾气</h2>
+      <p class="lead reveal" style="--d:.06s">瓦猫不是“一种”猫。从昆明呈贡到大理鹤庆，再到文山与丽江永胜，几百公里山路，养出四种完全不同的造型。轻触卡片，翻到背面。</p>
+
+      <div class="cards">
+        <article class="card reveal" data-school="呈贡" style="--d:.02s">
+          <div class="card__inner" tabindex="0" role="button" aria-pressed="false" aria-label="呈贡瓦猫，轻触翻面查看知识">
+            <div class="card__face card__front">
+              <img src="assets/img/17.svg" alt="呈贡瓦猫插画：圆头圆脑，咧嘴大笑，琉璃釉" loading="lazy" width="800" height="1000">
+              <div class="card__head">
+                <span class="card__no">01</span>
+                <h3>呈贡</h3>
+                <p>圆头圆脑，咧嘴就笑</p>
+              </div>
+              <span class="card__hint">轻触翻面</span>
+            </div>
+            <div class="card__face card__back">
+              <p class="card__tag">天真派 · 昆明呈贡</p>
+              <h3>像刚满月的小猫，<br>被捏成了守护神。</h3>
+              <dl>
+                <div><dt>特征</dt><dd>圆头圆脑、咧嘴大笑、琉璃釉、憨态可掬</dd></div>
+                <div><dt>寓意</dt><dd>守屋、纳福、镇宅</dd></div>
+                <div><dt>一句话</dt><dd>它的笑不是讨好，是“这家人我罩了”。</dd></div>
+              </dl>
+              <button class="btn btn--ghost pick" type="button" data-school="呈贡">请这一尊 · 呈贡</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-school="鹤庆" style="--d:.06s">
+          <div class="card__inner" tabindex="0" role="button" aria-pressed="false" aria-label="鹤庆瓦猫，轻触翻面查看知识">
+            <div class="card__face card__front">
+              <img src="assets/img/18.svg" alt="鹤庆瓦猫插画：大嘴、犄角，造型夸张" loading="lazy" width="800" height="1000">
+              <div class="card__head">
+                <span class="card__no">02</span>
+                <h3>鹤庆</h3>
+                <p>大嘴比身子还大</p>
+              </div>
+              <span class="card__hint">轻触翻面</span>
+            </div>
+            <div class="card__face card__back">
+              <p class="card__tag">夸张派 · 大理鹤庆</p>
+              <h3>嘴有多大，<br>胃口就有多大。</h3>
+              <dl>
+                <div><dt>特征</dt><dd>大嘴、双犄角、造型夸张、张口吞灾</dd></div>
+                <div><dt>寓意</dt><dd>吞邪、镇宅、护院</dd></div>
+                <div><dt>一句话</dt><dd>它张着嘴，替你把一整年的不顺都吃下去。</dd></div>
+              </dl>
+              <button class="btn btn--ghost pick" type="button" data-school="鹤庆">请这一尊 · 鹤庆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-school="文山" style="--d:.1s">
+          <div class="card__inner" tabindex="0" role="button" aria-pressed="false" aria-label="文山瓦猫，轻触翻面查看知识">
+            <div class="card__face card__front">
+              <img src="assets/img/19.svg" alt="文山瓦猫插画：陶罐身体，倒三角头，颈系铜铃" loading="lazy" width="800" height="1000">
+              <div class="card__head">
+                <span class="card__no">03</span>
+                <h3>文山</h3>
+                <p>身体是一只小陶罐</p>
+              </div>
+              <span class="card__hint">轻触翻面</span>
+            </div>
+            <div class="card__face card__back">
+              <p class="card__tag">器物派 · 文山</p>
+              <h3>把家底的罐子，<br>做成了守家的猫。</h3>
+              <dl>
+                <div><dt>特征</dt><dd>陶罐身、倒三角头、颈系铜铃</dd></div>
+                <div><dt>寓意</dt><dd>聚财、报平安——铃响，即安</dd></div>
+                <div><dt>一句话</dt><dd>它把“过日子”三个字，烧进了陶土里。</dd></div>
+              </dl>
+              <button class="btn btn--ghost pick" type="button" data-school="文山">请这一尊 · 文山</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-school="永胜" style="--d:.14s">
+          <div class="card__inner" tabindex="0" role="button" aria-pressed="false" aria-label="永胜瓦猫，轻触翻面查看知识">
+            <div class="card__face card__front">
+              <img src="assets/img/20.svg" alt="永胜瓦猫插画：素胎灰陶，额头王字，猫形似虎" loading="lazy" width="800" height="1000">
+              <div class="card__head">
+                <span class="card__no">04</span>
+                <h3>永胜</h3>
+                <p>猫形虎相，额头一个王</p>
+              </div>
+              <span class="card__hint">轻触翻面</span>
+            </div>
+            <div class="card__face card__back">
+              <p class="card__tag">猛虎派 · 丽江永胜</p>
+              <h3>不敢真请老虎，<br>就请一只像虎的猫。</h3>
+              <dl>
+                <div><dt>特征</dt><dd>素胎灰陶、额有“王”字、通身虎斑</dd></div>
+                <div><dt>寓意</dt><dd>降山虎、驱邪、镇宅</dd></div>
+                <div><dt>一句话</dt><dd>山里的规矩，被它一爪子按在屋脊上。</dd></div>
+              </dl>
+              <button class="btn btn--ghost pick" type="button" data-school="永胜">请这一尊 · 永胜</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="tiny reveal">造型依据：人民日报《云南瓦猫是种什么“喵”》四大流派特征整理。</p>
+    </div>
+  </section>
+
+  <!-- ============ 请猫仪式 ============ -->
+  <section id="ritual" class="ritual">
+    <div class="wrap">
+      <p class="kicker">03 / 请猫</p>
+      <h2 class="reveal">请一尊瓦猫回家</h2>
+      <p class="lead reveal" style="--d:.06s">选流派、定釉色、写一句心愿。开光之后，它会带着你的话，重新蹲上屋脊。</p>
+
+      <div class="ritual__grid">
+        <div class="stage reveal" id="stage">
+          <div class="stage__glow" aria-hidden="true"></div>
+          <canvas id="catCanvas" width="1000" height="1250" role="img" aria-label="瓦猫与心愿牌实时预览">你的浏览器不支持 Canvas，请更换浏览器。</canvas>
+          <div class="stage__particles" id="particles" aria-hidden="true"></div>
+          <p class="stage__caption"><span id="capSchool">呈贡</span> · <span id="capGlaze">赭红</span><span class="stage__wish" id="capWish">平安喜乐</span></p>
+        </div>
+
+        <div class="controls">
+          <div class="stepline" aria-hidden="true">
+            <span class="is-on">01</span><i></i><span>02</span><i></i><span>03</span><i></i><span>04</span>
+          </div>
+
+          <div class="control">
+            <h3><span>一</span>选流派</h3>
+            <div class="chips" role="group" aria-label="选择瓦猫流派" id="schoolChips">
+              <button type="button" class="chip is-active" data-school="呈贡" aria-pressed="true"><img src="assets/img/17.svg" alt="" width="40" height="50">呈贡</button>
+              <button type="button" class="chip" data-school="鹤庆" aria-pressed="false"><img src="assets/img/18.svg" alt="" width="40" height="50">鹤庆</button>
+              <button type="button" class="chip" data-school="文山" aria-pressed="false"><img src="assets/img/19.svg" alt="" width="40" height="50">文山</button>
+              <button type="button" class="chip" data-school="永胜" aria-pressed="false"><img src="assets/img/20.svg" alt="" width="40" height="50">永胜</button>
+            </div>
+          </div>
+
+          <div class="control">
+            <h3><span>二</span>定釉色</h3>
+            <div class="swatches" role="group" aria-label="选择釉色" id="glazeChips">
+              <button type="button" class="swatch is-active" data-glaze="赭红" aria-pressed="true"><i style="--c:#B4532F"></i>赭红</button>
+              <button type="button" class="swatch" data-glaze="青灰" aria-pressed="false"><i style="--c:#7C8D89"></i>青灰</button>
+              <button type="button" class="swatch" data-glaze="琉璃黄" aria-pressed="false"><i style="--c:#D9A22B"></i>琉璃黄</button>
+              <button type="button" class="swatch" data-glaze="月白" aria-pressed="false"><i style="--c:#E2ECE7"></i>月白</button>
+            </div>
+          </div>
+
+          <div class="control">
+            <h3><span>三</span>写一句心愿</h3>
+            <div class="wishbox">
+              <input id="wish" type="text" maxlength="12" placeholder="平安喜乐" autocomplete="off" aria-describedby="wishHelp">
+              <span id="wishCount">0 / 12</span>
+            </div>
+            <div class="quick" id="quickWish">
+              <button type="button">平安喜乐</button>
+              <button type="button">逢考必过</button>
+              <button type="button">家人安康</button>
+              <button type="button">早点回家</button>
+            </div>
+            <p class="tiny" id="wishHelp">最多 12 字，会写在八卦牌上。留空则默认“平安喜乐”。</p>
+          </div>
+
+          <div class="control">
+            <h3><span>四</span>开光</h3>
+            <button class="btn btn--solid btn--wide" id="blessBtn" type="button">开光 · 生成我的瓦猫</button>
+            <p class="tiny">生成后可在结果页保存图片，或在微信中长按保存。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 归宿 ============ -->
+  <section id="home" class="home">
+    <div class="wrap">
+      <p class="kicker">04 / 归宿</p>
+      <h2 class="reveal">它没有消失，<br>只是换了屋顶</h2>
+      <p class="lead reveal" style="--d:.06s">窗台、茶席、门厅——新的屋顶不需要瓦，但依然需要守护。下面这些画面，是我们替它想好的新家。</p>
+
+      <div class="scenes">
+        <figure class="reveal" style="--d:.02s">
+          <img src="assets/img/22.svg" alt="窗台上的月白瓦猫，旁边有绿植与晨光" loading="lazy" width="1200" height="900">
+          <figcaption><b>窗台</b>早上七点，第一缕光先落在它身上。</figcaption>
+        </figure>
+        <figure class="reveal" style="--d:.06s">
+          <img src="assets/img/23.svg" alt="茶席上的青灰瓦猫，桌上有茶壶与茶杯" loading="lazy" width="1200" height="900">
+          <figcaption><b>茶席</b>给客人留一个位置，也留一份安稳。</figcaption>
+        </figure>
+        <figure class="reveal" style="--d:.1s">
+          <img src="assets/img/24.svg" alt="门厅柜上的赭红瓦猫，旁边是贴着福字的门" loading="lazy" width="1200" height="900">
+          <figcaption><b>门厅</b>进门先看见它，像小时候看见外婆家的屋脊。</figcaption>
+        </figure>
+        <figure class="reveal" style="--d:.14s">
+          <img src="assets/img/21.svg" alt="暮色屋脊上的瓦猫剪影与月亮" loading="lazy" width="1600" height="1000">
+          <figcaption><b>屋脊</b>它本来该在的地方。</figcaption>
+        </figure>
+      </div>
+
+      <div class="poster reveal">
+        <img src="assets/img/25.svg" alt="瓦猫觉醒主视觉海报" loading="lazy" width="1000" height="1400">
+        <div class="poster__meta">
+          <p class="kicker">主视觉</p>
+          <h3>把这张海报<br>存进相册</h3>
+          <p class="tiny">长按图片保存，或点下方按钮下载。</p>
+          <a class="btn btn--solid" href="assets/img/poster.png" download="瓦猫觉醒-海报.png">下载海报</a>
+          <button class="btn btn--ghost" id="shareBtn" type="button">分享给朋友</button>
+        </div>
+      </div>
+
+      <div class="credit reveal">
+        <p class="kicker">落款</p>
+        <h3>《瓦猫觉醒》</h3>
+        <p>云南非遗瓦猫 · 数字插画与互动 H5</p>
+        <p class="credit__roles">策划 A　·　视觉 B　·　技术 C</p>
+        <p class="tiny">插画：团队原创 SVG 矢量绘制，共 25 幅。网页：原生 HTML / CSS / JavaScript，无第三方依赖，可离线运行。</p>
+        <p class="tiny">资料：人民日报《云南瓦猫是种什么“喵”》；人民网云南频道《云南瓦猫：走下屋脊 再安“新家”》；腾讯新闻《瓦猫正在成为旅居云南新IP》。</p>
+        <p class="seal" aria-hidden="true">瓦猫</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p>© 2025 瓦猫觉醒小组 · 指定命题（五）民族文化 创新表达</p>
+    <p class="tiny">本页为比赛演示作品，非商业用途。图片与文字资料版权归原作者所有，插画为团队原创。</p>
+  </div>
+</footer>
+
+<!-- 开光结果 -->
+<div class="sheet" id="resultSheet" hidden>
+  <div class="sheet__mask" data-close></div>
+  <div class="sheet__panel" role="dialog" aria-modal="true" aria-labelledby="resultTitle">
+    <button class="sheet__close" type="button" data-close aria-label="关闭">×</button>
+    <p class="kicker">开光完成</p>
+    <h3 id="resultTitle">它记住你的心愿了</h3>
+    <div class="sheet__img"><img id="resultImg" alt="生成的瓦猫心愿图"></div>
+    <p class="tiny">长按图片保存到相册，或点下方按钮下载。</p>
+    <div class="sheet__actions">
+      <a class="btn btn--solid" id="downloadBtn" download>保存图片</a>
+      <button class="btn btn--ghost" id="againBtn" type="button">再请一尊</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="js/art-data.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
